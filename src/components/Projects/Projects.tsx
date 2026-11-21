@@ -41,6 +41,64 @@ const hegazyScreens: ProjectScreen[] = [
   },
 ];
 
+
+const pulsetrackScreens: ProjectScreen[] = [
+  {
+    src: "/projects/pulsetrack/employee-directory.png",
+    title: "Employee Management",
+    alt: "PulseTrack employee directory with search, filtering, sorting, column visibility, and pagination.",
+  },
+  {
+    src: "/projects/pulsetrack/employee-onboarding.png",
+    title: "Employee Onboarding",
+    alt: "Multi-step employee registration form with dynamic organizational and employment fields.",
+  },
+  {
+    src: "/projects/pulsetrack/permissions-rbac.png",
+    title: "Role Permissions",
+    alt: "Role-based permissions management with module access controls and unsaved changes.",
+  },
+  {
+    src: "/projects/pulsetrack/holiday-management.png",
+    title: "Holiday Management",
+    alt: "Annual holiday management with automatic weekend generation.",
+  },
+  {
+    src: "/projects/pulsetrack/shift-management.png",
+    title: "Shift Management",
+    alt: "Employee shift configuration with a custom time picker.",
+  },
+];
+
+const aetoScreens: ProjectScreen[] = [
+  {
+    src: "/projects/aeto/homepage-editorial.png",
+    title: "Homepage",
+    alt: "AETO Luxury Eyewear homepage with campaign banners and product imagery.",
+  },
+  {
+    src: "/projects/aeto/collection-listing.png",
+    title: "Product Collection",
+    alt: "AETO product collection with product listings and filtering options.",
+  },
+  {
+    src: "/projects/aeto/product-details.png",
+    title: "Product Details",
+    alt: "AETO eyewear product page with image gallery, color options, and product specifications.",
+  },
+  {
+    src: "/projects/aeto/brand-story-editorial.png",
+    title: "About Us",
+    alt: "AETO brand story and company information page.",
+  },
+  {
+    src: "/projects/aeto/contact-us.png",
+    title: "Contact Us",
+    alt: "AETO contact page with customer inquiry information and contact form.",
+  },
+];
+
+
 type Project = {
   title: string;
   description: string;
@@ -84,9 +142,28 @@ const projects: Project[] = [
     screens: hegazyScreens,
   },
   {
-    title: "Taj Holding",
+    title: "PulseTrack",
+    category: "HR System",
     description:
-      "Built an enterprise-grade multilingual corporate platform with scalable architecture, reusable UI components, design-system driven development, and production-ready responsive experiences.",
+      "Bilingual HR and attendance system developed with React, featuring employee onboarding, organizational management, role-based permissions, real-time attendance tracking, and reusable data management components.",
+    image: pulsetrackScreens[0].src,
+    technologies: [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "React Hook Form",
+      "Zod",
+      "i18next",
+    ],
+    liveUrl: "",
+    githubUrl: "",
+    screens: pulsetrackScreens,
+  },
+  {
+    title: "Taj Holding",
+    category: "Corporate Website",
+    description:
+      "Built a multilingual corporate website with scalable architecture, reusable UI components, design-system driven development, and production-ready responsive experiences.",
     image: "/taj.png",
     technologies: ["Next.js", "TypeScript", "Tailwind CSS", "GSAP", "Supabase"],
     liveUrl: "https://www.tajholding.com/en",
@@ -94,8 +171,9 @@ const projects: Project[] = [
   },
   {
     title: "Kalima Platform",
+    category: "E-commerce",
     description:
-      "Production-grade platform with a controlled order lifecycle (Pending → Received → Confirmed → Returned) and KPI-based performance tracking with secure watermarking.",
+      "Educational e-commerce platform featuring product listings, promotional offers, order lifecycle management, staff performance tracking, and secure order verification workflows.",
     image: "/Screenshot 2026-04-30 121035.png",
     technologies: ["React", "Tailwind CSS", "Framer Motion"],
     liveUrl: "https://kalima-edu.com/",
@@ -104,8 +182,9 @@ const projects: Project[] = [
 
   {
     title: "CreMedia",
+    category: "Landing Page",
     description:
-      "Freelance corporate landing page built for a real client, featuring responsive layouts, polished UI, and smooth interactive animations.",
+      "Agency landing page developed with Astro and Tailwind CSS, featuring GSAP-powered scroll animations, parallax effects, interactive navigation, and an expandable services section.",
     image: "/cremedia.png",
     technologies: ["Astro", "Tailwind CSS", "Framer Motion", "GSAP"],
     liveUrl: "https://www.cremediaeg.com/",
@@ -113,8 +192,9 @@ const projects: Project[] = [
   },
   {
     title: "Travel and Tour",
+    // category: "Travel Platform",
     description:
-      "Tour and Travel app for easy planning and unforgettable adventures — powered by an AI voice assistant built with LiveKit, Deepgram, and Google Gemini.",
+      "Travel planning and booking platform powered by an AI voice assistant built with LiveKit, Deepgram, and Google Gemini.",
     image: "/Screenshot 2025-01-05 222818.png",
     technologies: [
       "Next.js",
@@ -129,9 +209,10 @@ const projects: Project[] = [
   },
   {
     title: "AETO Luxury Eyewear",
+    category: "E-commerce",
     description:
-      "Premium Shopify storefront with a fully custom theme — editorial layouts, multilingual RTL/LTR, dynamic section architecture, and cinematic campaigns.",
-    image: "/ateo.png",
+      "Premium e-commerce storefront featuring a customized Shopify theme, multilingual RTL/LTR support, reusable sections, and responsive product browsing experiences.",
+    image: aetoScreens[0].src,
     technologies: [
       "Shopify",
       "Liquid",
@@ -139,26 +220,19 @@ const projects: Project[] = [
       "JavaScript",
       "HTML/CSS",
     ],
-    liveUrl: "https://aetoeyewear.com/ar-ae",
+    liveUrl: "",
     githubUrl: "",
+    screens: aetoScreens,
   },
   {
     title: "Najran Health Platform",
+    // category: "Healthcare Platform",
     description:
       "Full-stack bilingual (AR/EN) healthcare platform with advanced GSAP animations and a role-based admin dashboard for appointment and operations management.",
     image: "/najran-health.png",
     technologies: ["Next.js", "TypeScript", "Supabase", "GSAP", "Tailwind CSS"],
     liveUrl: "https://najran-health.vercel.app/",
     githubUrl: "",
-  },
-  {
-    title: "Movie App",
-    description:
-      "React app for exploring trending TV shows and movies with ratings submission and secure authentication.",
-    image: "/Screenshot 2025-07-28 220237.png",
-    technologies: ["React", "Redux", "Tailwind CSS", "TMDB API"],
-    liveUrl: "https://movie-app-mu-five-17.vercel.app/",
-    githubUrl: "https://github.com/AbdelrahmanHabib24/MovieApp",
   },
   // {
   //   title: "Food Delivery",
@@ -169,15 +243,6 @@ const projects: Project[] = [
   //   liveUrl: "https://food-delivery-seven-vert.vercel.app/",
   //   githubUrl: "https://github.com/AbdelrahmanHabib24/Food-Delivery",
   // },
-  {
-    title: "Car Rental Dashboard",
-    description:
-      "Responsive car-rental admin dashboard — fleet status, add/edit vehicles and drivers, bookings, filters, and real-time earnings.",
-    image: "/Car-Rental.png",
-    technologies: ["React", "Tailwind CSS", "Zustand", "React Router"],
-    liveUrl: "https://car-rental-dashboard-peach.vercel.app/",
-    githubUrl: "https://github.com/AbdelrahmanHabib24/CarRental---Dashboard",
-  },
 ];
 
 export default function Projects() {
@@ -238,49 +303,55 @@ export default function Projects() {
                     className="w-full h-full object-fill  transition-transform duration-500 group-hover:scale-[1.03] drop-shadow-md"
                   />
                   {/* Gradient overlay on hover */}
-                  <div
-                    className="absolute inset-0 flex items-center justify-center gap-3 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 [@media(hover:none)]:opacity-100 transition-opacity duration-[250ms]"
-                    style={{
-                      background:
-                        "linear-gradient(to top, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.2) 60%, transparent 100%)",
-                    }}
-                  >
-                    {project.screens && (
-                      <button
-                        type="button"
-                        onClick={() => setGallery(project)}
-                        aria-label={`View screens for ${project.title}`}
-                        className={actionIconClassName}
-                      >
-                        <Eye size={17} />
-                      </button>
-                    )}
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`Open ${project.title} live demo in a new tab`}
-                      className={actionIconClassName}
+                  {(project.screens ||
+                    project.liveUrl ||
+                    project.githubUrl) && (
+                    <div
+                      className="absolute inset-0 flex items-center justify-center gap-3 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 [@media(hover:none)]:opacity-100 transition-opacity duration-[250ms]"
+                      style={{
+                        background:
+                          "linear-gradient(to top, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.2) 60%, transparent 100%)",
+                      }}
                     >
-                      <ExternalLink size={17} />
-                    </a>
-                    {project.githubUrl && (
-                      <a
-                        href={project.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={actionIconClassName}
-                      >
-                        <Github size={17} />
-                      </a>
-                    )}
-                  </div>
+                      {project.screens && (
+                        <button
+                          type="button"
+                          onClick={() => setGallery(project)}
+                          aria-label={`View screens for ${project.title}`}
+                          className={actionIconClassName}
+                        >
+                          <Eye size={17} />
+                        </button>
+                      )}
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`Open ${project.title} live demo in a new tab`}
+                          className={actionIconClassName}
+                        >
+                          <ExternalLink size={17} />
+                        </a>
+                      )}
+                      {project.githubUrl && (
+                        <a
+                          href={project.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={actionIconClassName}
+                        >
+                          <Github size={17} />
+                        </a>
+                      )}
+                    </div>
+                  )}
                 </div>
 
                 {/* Content */}
                 <div className="p-5">
-                  <h3 className="flex items-center gap-2 text-base font-bold text-gray-900 dark:text-white mb-2">
-                    {project.screens ? (
+                  <h3 className="flex flex-wrap items-center gap-2 text-base font-bold text-gray-900 dark:text-white mb-2">
+                    {project.screens || !project.liveUrl ? (
                       project.title
                     ) : (
                       <a
@@ -293,7 +364,7 @@ export default function Projects() {
                       </a>
                     )}
                     {project.category && (
-                      <span className="inline-block rounded-full border border-cyan-100 bg-cyan-50 px-2.5 py-0.5 text-[11px] leading-none text-cyan-700 dark:border-cyan-500/20 dark:bg-cyan-500/10 dark:text-cyan-300">
+                      <span className="inline-block whitespace-nowrap rounded-full border border-cyan-100 bg-cyan-50 px-2.5 py-0.5 text-[11px] leading-none text-cyan-700 dark:border-cyan-500/20 dark:bg-cyan-500/10 dark:text-cyan-300">
                         {project.category}
                       </span>
                     )}

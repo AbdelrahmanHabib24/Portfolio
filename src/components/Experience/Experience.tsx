@@ -12,7 +12,7 @@ const experiences = [
     type: "work",
     title: "Front End Developer",
     company: "Mavoid — Alexandria, Egypt",
-    period: "Oct 2025 – April 2026",
+    period: "Oct 2025 – Jun 2026",
     points: [
       "Built Gazala E-commerce & MUP property platform (React + ShadCN) with lease lifecycle (Draft → Active → Ended) and automated invoicing.",
       "Delivered invoices/payments and maintenance center (search, filters, pagination, CRUD) using reusable shared components and role-based permissions.",

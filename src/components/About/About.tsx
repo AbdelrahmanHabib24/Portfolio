@@ -34,9 +34,8 @@ export default function About() {
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mt-2">
             About <span className="bg-gradient-to-r from-cyan-400 via-sky-400 to-blue-500 bg-clip-text text-transparent">Me</span>
           </h2>
-          <p className="text-base sm:text-lg max-w-xl mx-auto text-gray-500 dark:text-gray-400 mt-5">
-            Discover my journey, skills, and passion for creating impactful digital solutions.
-          </p>
+          <p className="text-base sm:text-lg max-w-3xl mx-auto text-gray-500 dark:text-gray-400 mt-5">
+Frontend Developer with nearly 2 years of experience building web applications using React, Next.js, and TypeScript. My experience includes real-time AI tracking systems, e-commerce platforms, ERP applications, and property management systems.          </p>
         </motion.div>
 
         {/* ── Grid ────────────────────────────────── */}
@@ -76,12 +75,11 @@ export default function About() {
             {/* Bullet list */}
             <ul className="mb-10 space-y-3.5 text-sm sm:text-base text-gray-600 dark:text-gray-300 leading-relaxed">
               {[
-               "Building scalable and high-performance web applications with React, Next.js, and TypeScript.",
-               "Experienced in real-time systems, AI-powered interfaces, and enterprise business solutions.",
-               "Passionate about creating clean, reusable, and maintainable frontend architectures.",
-               "Focused on performance, accessibility, and delivering polished user experiences.",
-               "Solving complex UI challenges through thoughtful engineering and modern technologies.",
-               "Continuously learning and adopting tools that improve product quality and developer experience.",
+                "State management and UI styling with JavaScript, Redux Toolkit, React Query, Zustand, Tailwind CSS, and Material UI.",
+                "Real-time web applications and live tracking workflows powered by WebSocket integration.",
+                "Interactive map experiences and an AI voice assistant built with modern browser APIs.",
+                "Business systems covering property management, employee administration, and financial invoicing workflows.",
+                "Maintainable production code with modular UI architecture, REST API integration, and clean frontend state handling.",
               ].map((item, i) => (
                 <motion.li
                   key={i}

@@ -2,7 +2,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { useContext, useState, useEffect } from "react";
 import { ThemeContext } from "../ThemeContext/ThemeContext";
-import { Sun, Moon, Menu, X, User, Code, Briefcase, GraduationCap, Mail } from "lucide-react";
+import { Sun, Moon, Menu, X, User, Briefcase, GraduationCap, Mail } from "lucide-react";
 
 type SectionId = "home" | "about" | "skills" | "projects" | "experience" | "contact";
 
