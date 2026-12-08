@@ -35,7 +35,7 @@ export default function About() {
             About <span className="bg-gradient-to-r from-cyan-400 via-sky-400 to-blue-500 bg-clip-text text-transparent">Me</span>
           </h2>
           <p className="text-base sm:text-lg max-w-3xl mx-auto text-gray-500 dark:text-gray-400 mt-5">
-            Frontend Developer with nearly 2 years of experience building React, Next.js, and TypeScript apps, including real-time AI tracking, e-commerce, ERP, and property management systems.
+            Frontend Developer with 2 years of experience building React, Next.js, and TypeScript apps, including real-time AI tracking, e-commerce, ERP, and property management systems.
           </p>        </motion.div>
 
         {/* ── Grid ────────────────────────────────── */}
