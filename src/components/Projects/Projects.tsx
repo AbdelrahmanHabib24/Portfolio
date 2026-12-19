@@ -99,6 +99,49 @@ const aetoScreens: ProjectScreen[] = [
 ];
 
 
+const ghazalaScreens: ProjectScreen[] = [
+  {
+    src: "/projects/ghazala-ecommerce/our-collection.webp",
+    title: "Our Collection & Pagination",
+    alt: "Ghazala E-commerce collection page with category filtering, product cards, and pagination controls.",
+  },
+  {
+    src: "/projects/ghazala-ecommerce/hero-dynamic-slider.webp",
+    title: "Dynamic Hero Slider",
+    alt: "Ghazala E-commerce storefront hero featuring a dynamic gold jewelry slider and announcement bar.",
+  },
+  {
+    src: "/projects/ghazala-ecommerce/storefront-new-arrivals.webp",
+    title: "Featured Collection & Variant Cards",
+    alt: "Redesigned featured collection section with color swatches, discount badges, and variant image thumbnails.",
+  },
+  {
+    src: "/projects/ghazala-ecommerce/product-customization.webp",
+    title: "Product Customization & Variant Selection",
+    alt: "Product details page with custom engraving text, image upload, variant selector, and staged order summary.",
+  },
+  {
+    src: "/projects/ghazala-ecommerce/checkout-workflow.webp",
+    title: "Checkout, Promo & Shipping Calculation",
+    alt: "Validated checkout form with applied promo code, VAT tax calculation, and city-based shipping rate.",
+  },
+  {
+    src: "/projects/ghazala-ecommerce/admin-hero-management.webp",
+    title: "Admin Hero Slider Management",
+    alt: "Admin dashboard interface for managing bilingual hero slider products, visibility, and display order.",
+  },
+  {
+    src: "/projects/ghazala-ecommerce/admin-orders-list.webp",
+    title: "Admin Orders Management",
+    alt: "Admin orders dashboard displaying real-time status counters and incoming customer orders.",
+  },
+  {
+    src: "/projects/ghazala-ecommerce/admin-order-details.webp",
+    title: "Order Details & Bundle Inventory",
+    alt: "Admin order detail view showing customer shipping details, bundle unit counts, and itemized pricing.",
+  },
+];
+
 type Project = {
   title: string;
   description: string;
@@ -108,6 +151,7 @@ type Project = {
   githubUrl: string;
   category?: string;
   screens?: ProjectScreen[];
+  galleryNote?: string;
 };
 
 const actionIconClassName =
@@ -158,6 +202,25 @@ const projects: Project[] = [
     liveUrl: "",
     githubUrl: "",
     screens: pulsetrackScreens,
+  },
+  {
+    title: "Ghazala E-commerce",
+    category: "E-commerce",
+    description:
+      "Redesigned e-commerce storefront and admin interfaces featuring a dynamic hero slider, product customization with variant selection, and validated checkout workflows.",
+    image: ghazalaScreens[0].src,
+    technologies: [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Radix UI",
+      "Axios",
+      "i18next",
+    ],
+    liveUrl: "",
+    githubUrl: "",
+    screens: ghazalaScreens,
+    galleryNote: "Project screenshots (captured using demonstration data).",
   },
   {
     title: "Taj Holding",
@@ -392,6 +455,7 @@ export default function Projects() {
         <ProjectGallery
           title={gallery.title}
           screens={gallery.screens}
+          note={gallery.galleryNote}
           onClose={() => setGallery(null)}
         />
       )}

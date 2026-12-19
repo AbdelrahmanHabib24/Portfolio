@@ -6,6 +6,7 @@ export type ProjectScreen = { src: string; title: string; alt: string };
 type ProjectGalleryProps = {
   title: string;
   screens: ProjectScreen[];
+  note?: string;
   onClose: () => void;
 };
 
@@ -15,6 +16,7 @@ const navigationButtonClassName =
 export default function ProjectGallery({
   title,
   screens,
+  note = "Project screenshots",
   onClose,
 }: ProjectGalleryProps) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -83,7 +85,7 @@ export default function ProjectGallery({
               {title} &middot; Screens
             </h2>
             <p id="project-gallery-note" className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-              Project screenshots
+              {note}
             </p>
           </div>
           <button
