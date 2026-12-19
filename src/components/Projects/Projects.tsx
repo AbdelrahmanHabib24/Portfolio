@@ -101,44 +101,44 @@ const aetoScreens: ProjectScreen[] = [
 
 const ghazalaScreens: ProjectScreen[] = [
   {
-    src: "/projects/ghazala-ecommerce/our-collection.webp",
-    title: "Our Collection & Pagination",
-    alt: "Ghazala E-commerce collection page with category filtering, product cards, and pagination controls.",
-  },
-  {
     src: "/projects/ghazala-ecommerce/hero-dynamic-slider.webp",
     title: "Dynamic Hero Slider",
     alt: "Ghazala E-commerce storefront hero featuring a dynamic gold jewelry slider and announcement bar.",
   },
   {
+    src: "/projects/ghazala-ecommerce/our-collection.webp",
+    title: "Product Collection",
+    alt: "Ghazala E-commerce collection page with filtering, product cards, and pagination controls.",
+  },
+  {
     src: "/projects/ghazala-ecommerce/storefront-new-arrivals.webp",
-    title: "Featured Collection & Variant Cards",
-    alt: "Redesigned featured collection section with color swatches, discount badges, and variant image thumbnails.",
+    title: "Featured Products",
+    alt: "Featured products section with category tabs, color swatches, discount badges, and variant thumbnails.",
   },
   {
     src: "/projects/ghazala-ecommerce/product-customization.webp",
-    title: "Product Customization & Variant Selection",
-    alt: "Product details page with custom engraving text, image upload, variant selector, and staged order summary.",
+    title: "Product Customization",
+    alt: "Product details page with custom engraving input, image upload, and variant selection.",
   },
   {
     src: "/projects/ghazala-ecommerce/checkout-workflow.webp",
-    title: "Checkout, Promo & Shipping Calculation",
-    alt: "Validated checkout form with applied promo code, VAT tax calculation, and city-based shipping rate.",
+    title: "Checkout & Shipping",
+    alt: "Validated checkout form with applied promo code, VAT calculation, and city-based shipping rate.",
   },
   {
     src: "/projects/ghazala-ecommerce/admin-hero-management.webp",
-    title: "Admin Hero Slider Management",
+    title: "Hero Slider Management",
     alt: "Admin dashboard interface for managing bilingual hero slider products, visibility, and display order.",
   },
   {
     src: "/projects/ghazala-ecommerce/admin-orders-list.webp",
-    title: "Admin Orders Management",
+    title: "Order Management",
     alt: "Admin orders dashboard displaying real-time status counters and incoming customer orders.",
   },
   {
     src: "/projects/ghazala-ecommerce/admin-order-details.webp",
-    title: "Order Details & Bundle Inventory",
-    alt: "Admin order detail view showing customer shipping details, bundle unit counts, and itemized pricing.",
+    title: "Order Details & Inventory",
+    alt: "Admin order detail view showing customer shipping details, bundle unit counts, and order summary.",
   },
 ];
 
@@ -213,14 +213,12 @@ const projects: Project[] = [
       "React",
       "Vite",
       "Tailwind CSS",
-      "Radix UI",
       "Axios",
       "i18next",
     ],
     liveUrl: "",
     githubUrl: "",
     screens: ghazalaScreens,
-    galleryNote: "Project screenshots (captured using demonstration data).",
   },
   {
     title: "Taj Holding",
