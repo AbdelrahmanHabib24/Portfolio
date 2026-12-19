@@ -10,7 +10,7 @@ const reveal: Variants = {
 const experiences = [
   {
     type: "work",
-    title: "Front End Developer",
+    title: "Full Stack Developer",
     company: "Mavoid — Alexandria, Egypt",
     period: "Oct 2025 – Nov 2026",
     points: [
